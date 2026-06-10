@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Tailwind v4: design tokens / theme customizations go here via @theme if needed.
+   This demo uses default utilities plus a subtle page background. */
+
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
